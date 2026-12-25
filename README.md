@@ -29,3 +29,6 @@ The earlier note stays visible in both runs, but it is not evidence of where the
 The two runs are independent and use immutable fictional notes. See [Verification](VERIFICATION.md) for the recorded test. To rerun, record `python3 --version` and compare your CLI output with the expected answers above.
 
 The confirmation flag is fixture input, not a real validation service. Retrieval is simulated by supplying the same two known notes. This is a deterministic teaching example, not an LLM benchmark, production memory engine, or proof of permissions, audit, erasure, or operational performance.
+
+## License
+The original teaching example and documentation are provided under the [MIT License](LICENSE). The example uses fictional records only.
